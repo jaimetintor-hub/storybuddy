@@ -1,0 +1,22 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg-secondary);
+  background-image:
+    radial-gradient(ellipse at top, rgba(139, 69, 19, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom right, rgba(139, 69, 19, 0.02) 0%, transparent 40%);
+}
+
+@media (prefers-color-scheme: dark) {
+  .main-content {
+    background: var(--bg-secondary);
+    background-image:
+      radial-gradient(ellipse at top, rgba(212, 165, 116, 0.02) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(212, 165, 116, 0.01) 0%, transparent 40%);
+  }
+}
